@@ -19,7 +19,7 @@ jobs:
           persist-credentials: false
 
       - name: GitHub PAT is injected only for allowed API route
-        uses: always-further/runseal@main
+        uses: always-further/runseal@ee1b3b708b5e748c4aabfd46b3259304f0162e0c # main on 2026-12-05, TODO: use a release instead
         env:
           RUNSEAL_GITHUB_PAT: ${{ secrets.RUNSEAL_GITHUB_PAT }}
         with:
